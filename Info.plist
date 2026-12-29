@@ -3,6 +3,7 @@
 <key>CFBundleIdentifier</key><string>local.trilam.nghinhe</string>
 <key>CFBundleExecutable</key><string>ShortBreak</string>
 <key>CFBundleName</key><string>Short Break</string>
+<key>CFBundleIconFile</key><string>ShortBreak.icns</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleVersion</key><string>1</string>
 <key>CFBundleShortVersionString</key><string>1.0</string>
